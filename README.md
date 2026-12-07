@@ -2,7 +2,7 @@
 
 An n8n workflow that finds small businesses with a website and writes a draft first message for each one. Plain rules pick the businesses. AI writes the words. Nothing is ever sent. Every message is a draft for a person to read first.
 
-**Demo video:** 
+**Demo video:** https://www.loom.com/share/93491c19bce549af91487048535d71d8
 
 The finder uses public map listings of real businesses. It keeps only the business name, the category and the website. It does not collect emails, phone numbers or owner names, and it never contacts anyone.
 
